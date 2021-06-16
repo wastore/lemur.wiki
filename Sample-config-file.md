@@ -1,3 +1,4 @@
+```
 num_threads=128
 az_storage_account="myaccount"
 az_blob_ep_url="https://myaccount.blob.core.windows.net/"
@@ -15,3 +16,4 @@ archive "archive1" {
     container="import"
     region="eastus2"
 }
+```
