@@ -1,19 +1,20 @@
 ```
 num_threads=128
-az_storage_account="myaccount"
-az_blob_ep_url="https://myaccount.blob.core.windows.net/"
-az_dfs_ep_url=""
-az_kv_url="https://azure-kv.vault.azure.net/"
-az_kv_secret_name="kvsecret"
+az_storage_account=""
+az_kv_name=""
+az_kv_secret_name=""
 region="eastus2"
 bandwidth=0
-exportprefix="dir1/dir2"
+exportprefix=""
+plan_dir="/home/azureuser/.copytool"
+log_level="info"
+cache_limit=2
 archive "archive1" {
     id=1
     num_threads=128
     root=""
     compression="off"
-    container="import"
+    container="volve"
     region="eastus2"
 }
 ```
