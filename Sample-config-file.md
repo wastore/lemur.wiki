@@ -9,6 +9,7 @@ exportprefix=""
 plan_dir="/home/azureuser/.copytool"
 log_level="info"
 cache_limit=2
+event_fifo_path="/home/azureuser/eventfifo"
 archive "archive1" {
     id=1
     num_threads=128
