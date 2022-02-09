@@ -17,5 +17,6 @@ archive "archive1" {
     compression="off"
     container="volve"
     region="eastus2"
+    hns_enabled="false"
 }
 ```
